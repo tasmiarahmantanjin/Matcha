@@ -1,6 +1,6 @@
 # Dockerfile for Match Frontend
 
-FROM node:12
+FROM node:22-alpine
 
 WORKDIR /client
 
@@ -18,7 +18,7 @@ EXPOSE 3000
 
 # Run app
 
-CMD ["npm", "start"]
+CMD ["npm", "start", "--", "--host"]
 
 
 # How to Build

@@ -39,7 +39,7 @@ services:
       - default
 
   db:
-    image: postgres:10.4
+    image: postgres:16-alpine
     build:
       context: ./db
       dockerfile: Dockerfile
