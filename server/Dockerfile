@@ -1,6 +1,6 @@
 #  Dockerfile for Matcha Backend
 
-FROM node:12
+FROM node:22-alpine
 
 WORKDIR /server
 
